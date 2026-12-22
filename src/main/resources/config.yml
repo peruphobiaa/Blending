@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------
+#  BleedingCraft - config.yml
+#  Toda la logica del sangrado es configurable aqui.
+#  Los TEXTOS (mensajes de chat, help, etc.) estan en messages.yml
+# ---------------------------------------------------------------
+
+bleeding:
+
+  # ------- Como se ACTIVA el sangrado -------
+  activation:
+    # DAMAGE   -> solo por cantidad de dano recibido en un golpe
+    # HEARTS   -> solo cuando tu vida baja de X corazones
+    # BOTH     -> se activa si se cumple cualquiera de las dos (por defecto)
+    mode: BOTH
+
+    # Dano minimo de un golpe para empezar a sangrar (1 corazon = 2 de dano)
+    damage-threshold: 6.0
+
+    # Corazones actuales por debajo (o igual) de los cuales empiezas a sangrar
+    hearts-threshold: 4.0
+
+  # ------- Progresion (niveles de sangrado) -------
+  progression:
+    # Danio acumulado necesario para subir cada nivel de sangrado
+    damage-per-level: 4.0
+    # Nivel maximo (no puede superar la cantidad de post-effects listados abajo)
+    max-level: 3
+
+  # ------- Perdida de vida por sangrar -------
+  tick:
+    # Corazones que pierdes cada intervalo (0.5 = medio corazon)
+    heart-loss: 0.5
+    # Segundos entre cada perdida de vida
+    interval-seconds: 5
+    # true = el sangrado puede matarte | false = te deja al menos con min-health-hearts
+    lethal: false
+    # Salud minima (en corazones) si lethal = false
+    min-health-hearts: 0.5
+
+  # ------- POST EFFECT del resourcepack -------
+  post-effect:
+    # Namespace del pack, con "rppe" + "sangre1" => rppe:sangre1
+    namespace: rppe
+    # Subcarpeta dentro de assets/<namespace>/post_effect/  (dejar "" si esta en la raiz)
+    directory: ""
+
+  # Lista de post effects segun el nivel de sangrado (nivel 1, 2, 3...)
+  # El nombre completo seria, p.ej.: rppe:sangre1
+  post-effects:
+    - sangre1
+    - sangre2
+    - sangre3
+
+  # ------- SONIDOS (nombre = key vanilla o enum Bukkit, volume, pitch) -------
+  sounds:
+    start:                      # al empezar a sangrar
+      name: ENTITY_PLAYER_HURT
+      volume: 1.0
+      pitch: 0.8
+    level-up:                   # al subir de nivel de sangrado
+      name: ENTITY_PLAYER_HURT
+      volume: 1.0
+      pitch: 0.6
+    tick:                       # cada vez que pierdes vida por sangrar
+      name: BLOCK_BUBBLE_COLUMN_UPWARDS_INSIDE
+      volume: 0.6
+      pitch: 0.5
+    cure:                       # al curarte con papel
+      name: ITEM_BOOK_PAGE_TURN
+      volume: 1.0
+      pitch: 1.2
+
+  # ------- CURACION con click derecho -------
+  curing:
+    # Material que cura el sangrado al hacer click derecho (PAPER por defecto)
+    material: PAPER
+    # true = consume todo el stack | false = consume solo 1 unidad
+    consume-entire-stack: false
+    # Curar automaticamente al morir/respawnear
+    cure-on-death: true
+    # Eliminar el sangrado al desconectarse
+    cure-on-quit: true
