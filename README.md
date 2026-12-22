@@ -1,12 +1,12 @@
-# MiPlugin - Plugin de Minecraft
+# MiPlugin - Plugin de Minecraft 26.3
 
-Un plugin personalizado para servidores de Minecraft (Paper/Spigot).
+Un plugin personalizado para servidores de Minecraft Paper 26.3.
 
 ## 📋 Requisitos
 
-- **Java 21** o superior
+- **Java 25** o superior
 - **Maven 3.8+**
-- Servidor: Paper 1.21.x (compatible con Spigot 1.21.x)
+- Servidor: **Paper 26.3** (compatible con Spigot 26.3)
 
 ## 🔨 Compilar el plugin
 
@@ -18,9 +18,10 @@ El archivo `.jar` se generará en la carpeta `target/`.
 
 ## 📦 Instalación
 
-1. Copia el archivo `MiPlugin-1.0.0.jar` a la carpeta `plugins/` de tu servidor.
-2. Reinicia el servidor.
-3. ¡Listo!
+1. Descarga el archivo `target/MiPlugin-1.0.0.jar`
+2. Copia el `.jar` a la carpeta `plugins/` de tu servidor Paper 26.3
+3. Reinicia el servidor
+4. ¡Listo!
 
 ## 🎮 Comandos
 
@@ -35,9 +36,9 @@ Próximamente se agregará un archivo `config.yml` para personalizar el plugin.
 
 ## 🛠️ Tecnologías
 
-- Paper API 1.21.4
+- Paper API 26.3
 - Maven
-- Java 21
+- Java 25
 - Adventure API (mensajes con colores)
 
 ## 📝 Licencia

@@ -1,9 +1,9 @@
 name: MiPlugin
 version: '${project.version}'
 main: com.tuplugin.miplugin.MiPlugin
-api-version: '1.21'
+api-version: '26.3'
 authors: [TuNombre]
-description: Un plugin personalizado para Minecraft
+description: Un plugin personalizado para Minecraft 26.3
 website: https://github.com/TU_USUARIO/mi-plugin-minecraft
 
 commands:

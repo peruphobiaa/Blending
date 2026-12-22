@@ -15,6 +15,7 @@ public final class MiPlugin extends JavaPlugin {
         // Plugin activado
         getLogger().info("¡MiPlugin ha sido activado!");
         getLogger().info("Versión: " + getDescription().getVersion());
+        getLogger().info("Corriendo en Minecraft 26.3");
     }
 
     @Override
