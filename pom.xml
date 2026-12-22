@@ -5,12 +5,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.tuplugin</groupId>
-    <artifactId>MiPlugin</artifactId>
+    <artifactId>BleedingCraft</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>MiPlugin</name>
-    <description>Un plugin personalizado para Minecraft 26.3</description>
+    <name>BleedingCraft</name>
+    <description>Sistema de sangrado con post effects de resourcepack para Minecraft 26.3</description>
 
     <properties>
         <java.version>25</java.version>

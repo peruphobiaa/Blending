@@ -1,18 +1,21 @@
-name: MiPlugin
+name: BleedingCraft
 version: '${project.version}'
-main: com.tuplugin.miplugin.MiPlugin
+main: com.tuplugin.bleeding.BleedingPlugin
 api-version: '26.3'
 authors: [TuNombre]
-description: Un plugin personalizado para Minecraft 26.3
-website: https://github.com/TU_USUARIO/mi-plugin-minecraft
+description: Sistema de sangrado con post effects de resourcepack para Minecraft 26.3
+website: https://github.com/TU_USUARIO/bleeding-craft
 
 commands:
-  miplugin:
-    description: Comando principal del plugin
-    usage: /miplugin
-    aliases: [mp]
+  bleeding:
+    description: Gestion del sistema de sangrado
+    usage: /<command> [help|status|start|stop|reload]
+    aliases: [bleed, bc]
 
 permissions:
-  miplugin.use:
-    description: Permite usar el comando principal
+  bleeding.use:
+    description: Permite usar /bleeding y curarse con papel
     default: true
+  bleeding.admin:
+    description: Permite forzar sangrado, curar a otros y recargar configs
+    default: op

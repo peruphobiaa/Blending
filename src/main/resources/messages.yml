@@ -1,0 +1,42 @@
+# ---------------------------------------------------------------
+#  BleedingCraft - messages.yml
+#  TODOS los textos del plugin son configurables aqui.
+#  Formato: MiniMessage  ->  <red> <bold> <gradient:...> etc.
+#  Placeholders disponibles marcados con {llaves}.
+# ---------------------------------------------------------------
+
+general:
+  prefix: "<dark_gray>[<maroon><bold>BleedingCraft</bold></dark_gray>]"
+  no-permission: "<red>No tienes permiso para hacer eso."
+  only-players: "<red>Este comando solo puede ser usado por jugadores."
+  reloaded: "<green><bold>Configuracion y mensajes recargados correctamente.</bold>"
+
+bleeding:
+  # Cuando empiezas a sangrar. Placeholders: {level} {effect}
+  started: "<red><bold>! Estás sangrando !</bold> <gray>(nivel {level}) — usa un papel con click derecho para curarte"
+  # Cuando subes de nivel de sangrado. Placeholders: {level} {effect}
+  worsened: "<dark_red><bold>Te estás desangrando más...</bold> <gray>(nivel {level})"
+  # Mensaje en cada tick de perdida de vida. Placeholders: {hearts} {level}
+  tick: "<gray>-<maroon>{hearts} ❤</maroon> <dark_gray>(sangrando, nivel {level})"
+  # Cuando el sangrado te deja al minimo de vida (lethal=false). Sin placeholders.
+  critical: "<dark_red><bold>Estás al límite...</bold> <gray>necesitas un papel YA"
+  # Cuando te curas con el papel. Placeholders: {item}
+  cured: "<green><bold>Has detenido el sangrado</bold> <gray>usando {item}."
+  # Click derecho con papel pero NO sangras. Sin placeholders.
+  not-bleeding: "<gray>No estás sangrando, no necesitas usar eso ahora."
+
+commands:
+  help:
+    header: "{prefix} <gray>Ayuda del sistema de sangrado:"
+    status: "<yellow>/bleeding status <gray>- Ver tu estado de sangrado"
+    start: "<yellow>/bleeding start [nivel] <gray>- Forzar sangrado (pruebas)"
+    stop: "<yellow>/bleeding stop [jugador] <gray>- Curar sangrado (admin)"
+    reload: "<yellow>/bleeding reload <gray>- Recargar config.yml y messages.yml"
+  status:
+    active: "{prefix} <red>Sangrando nivel <bold>{level}</bold> <gray>| post effect: <white>{effect}</white> | daño acumulado: <white>{damage}</white>"
+    not-active: "{prefix} <green>No estás sangrando."
+  player-not-found: "{prefix} <red>No se encontró al jugador <white>{player}</white>."
+  not-bleeding: "{prefix} <gray><white>{player}</white> no está sangrando."
+  force-started: "{prefix} <gold>Sangrado forzado a <white>{player}</white> (nivel {level})."
+  force-stopped: "{prefix} <green>Sangrado detenido para <white>{player}</white>."
+  unknown: "{prefix} <red>Subcomando desconocido: <white>{sub}</white>. Usa <yellow>/{label} help</yellow>."
